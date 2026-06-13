@@ -15,6 +15,7 @@
   <meta property="profile:last_name" content="Lê">
 
   <link rel="stylesheet" href="styles.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -108,9 +109,13 @@
       </div>
     </section>
 
-    <section class="section section-compact" id="highlights">
+    <section class="section section-compact section-alt" id="highlights">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-cyan"></div>
+        <div class="section-grid"></div>
+      </div>
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <div>
             <p class="section-kicker">At a glance</p>
             <h2>Key Highlights</h2>
@@ -118,7 +123,7 @@
           <p>Product delivery, growth, and engineering quality across a broad Android portfolio.</p>
         </div>
 
-        <div class="highlight-grid">
+        <div class="highlight-grid reveal-stagger">
           <article class="metric-card metric-primary">
             <span class="metric-number">3+</span>
             <h3>Years Android Experience</h3>
@@ -153,9 +158,13 @@
       </div>
     </section>
 
-    <section class="section" id="skills">
+    <section class="section section-alt section-reverse" id="skills">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-purple"></div>
+        <div class="section-grid"></div>
+      </div>
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <div>
             <p class="section-kicker">Technical toolkit</p>
             <h2>Core Tech Stack</h2>
@@ -163,7 +172,7 @@
           <p>A practical stack for shipping, measuring, and improving Android products.</p>
         </div>
 
-        <div class="skills-grid">
+        <div class="skills-grid reveal-stagger">
           <article class="skill-group">
             <h3>Languages</h3>
             <div class="chips"><span>Kotlin</span><span>Java</span></div>
@@ -216,9 +225,14 @@
       </div>
     </section>
 
-    <section class="section experience-section" id="experience">
+    <section class="section experience-section section-alt" id="experience">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-blue"></div>
+        <div class="section-glow section-glow-cyan section-glow-small"></div>
+        <div class="section-grid"></div>
+      </div>
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <div>
             <p class="section-kicker">Professional journey</p>
             <h2>Experience</h2>
@@ -226,7 +240,7 @@
           <p>Building Android products across startup-paced teams and high-volume portfolios.</p>
         </div>
 
-        <article class="experience-card featured-experience">
+        <article class="experience-card featured-experience reveal">
           <div class="experience-top">
             <div>
               <p class="featured-label">Current role · Featured experience</p>
@@ -288,7 +302,7 @@
           </div>
         </article>
 
-        <div class="experience-list">
+        <div class="experience-list reveal-stagger">
           <article class="experience-card">
             <div class="experience-top">
               <div>
@@ -340,9 +354,13 @@
       </div>
     </section>
 
-    <section class="section" id="achievements">
+    <section class="section section-alt section-reverse" id="achievements">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-green"></div>
+        <div class="section-grid"></div>
+      </div>
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <div>
             <p class="section-kicker">Delivery record</p>
             <h2>Achievements</h2>
@@ -350,7 +368,7 @@
           <p>Engineering outcomes at the intersection of product, growth, and stability.</p>
         </div>
 
-        <div class="achievement-grid">
+        <div class="achievement-grid reveal-stagger">
           <article><span>01</span><h3>Production Scale</h3><p>Contributed to development and maintenance of 50+ Android production applications.</p></article>
           <article><span>02</span><h3>Product Breadth</h3><p>Shipped trending AI, entertainment, utility, media, and internal automation products.</p></article>
           <article><span>03</span><h3>Revenue Focus</h3><p>Improved monetization across major ad networks and shared internal ads libraries.</p></article>
@@ -361,8 +379,12 @@
       </div>
     </section>
 
-    <section class="section section-compact" id="education">
-      <div class="container education-grid">
+    <section class="section section-compact section-alt" id="education">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-purple section-glow-small"></div>
+        <div class="section-grid"></div>
+      </div>
+      <div class="container education-grid reveal-stagger">
         <article class="education-card">
           <p class="section-kicker">Education</p>
           <h2>Information Technology</h2>
@@ -383,8 +405,12 @@
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-card">
+    <section class="section contact-section section-alt" id="contact">
+      <div class="section-bg" aria-hidden="true">
+        <div class="section-glow section-glow-cyan"></div>
+        <div class="section-glow section-glow-purple section-glow-small"></div>
+      </div>
+      <div class="container contact-card reveal">
         <div>
           <p class="section-kicker">Let's build useful products</p>
           <h2>Open to Android product opportunities.</h2>
